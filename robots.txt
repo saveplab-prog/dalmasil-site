@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /business/
+Disallow: /diary/business/
+Sitemap: https://dalmasil.com/sitemap.xml
